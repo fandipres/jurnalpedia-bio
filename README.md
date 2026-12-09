@@ -1,15 +1,15 @@
 # jurnalpedia-bio
 
-This repo contains the source code for the landing page of Jurnalpedia, an app that helps students and researchers understand the ins and outs of academic publishing through guidance, journal tips, and academic insights. This landing page serves as Jurnalpedia's introduction page for fellow #ResearchWarriors, and also applies to the bio.jurnalpedia.my.id landing page.
-
-The public site for **Jurnalpedia** (a journal encyclopedia, publishing tips, and publication coaching for students and researchers), served through GitHub Pages at `https://bio.jurnalpedia.my.id`.
+Source for the Jurnalpedia link-in-bio site at `https://bio.jurnalpedia.my.id`, served through GitHub Pages. Jurnalpedia is a journal encyclopedia with publishing tips and publication coaching for students and researchers (fellow #ResearchWarriors).
 
 | Part | Contents |
 |---|---|
-| `index.html` | Link-in-bio home page: website, Android app, community, email, WhatsApp, services, and social media |
-| `services/` | Services and products: digital products, journal publication coaching, promotion, service policy |
+| `index.html` | Home page: links to the website, Android app, community, email, WhatsApp, and social media, plus a menu of products and services |
+| `digital-product/` | Database Jurnal Indonesia (Excel) |
+| `mentoring/` | Consulting and mentoring packages for journal publication |
+| `promotion/` | Journal promotion in the app and website |
 | `privacy-policy/`, `terms-conditions/`, `disclaimer/`, `delete-account/` | Legal and account deletion pages |
 | `assets/` | Styles (automatic dark mode plus a toggle), a small script, and the local logos and icons |
 | `sitemap.xml`, `robots.txt`, `app-ads.txt`, `CNAME` | SEO, app ads file, and custom domain |
 
-A plain static site (HTML, CSS, and JS with no build step). It only links out to the app, website, and WhatsApp. Fonts and icons are loaded from Google Fonts and cdnjs.
+It is a plain static site: HTML, CSS, and JS with no build step. Fonts and icons load from Google Fonts and cdnjs.
