@@ -65,7 +65,8 @@ body { background-color: var(--bg-color); color: var(--text-main); display: flex
 .footer-links a { color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
 .footer-links a:hover { color: var(--text-main); text-decoration: underline; }
 .footer-copyright a { color: inherit; }
-.footer-copyright { color: var(--text-muted); }
+.footer-copyright { color: var(--text-muted); text-align: center; }
+@media (max-width: 480px) { .footer-copyright .pemisah { display: none; } .footer-copyright .studio { display: block; margin-top: 2px; } }
 
 @media (max-width: 480px) {
     body { padding: 1.5rem 0.75rem; }
